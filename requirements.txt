@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+httpx
+Pillow
+requests
+gunicorn
+Flask
+a2wsgi
+requests
